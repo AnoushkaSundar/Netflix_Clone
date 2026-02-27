@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Netflix+Sans:wght@300;400;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <header class="navbar">
+        <div class="navbar__logo">
+            <span class="netflix-wordmark">NETFLIX</span>
+        </div>
+        <nav class="navbar__links">
+            <a href="#">Home</a>
+            <a href="#">TV Shows</a>
+            <a href="#">Movies</a>
+            <a href="#">New &amp; Popular</a>
+            <a href="#">My List</a>
+        </nav>
+        <div class="navbar__right">
+            <span class="navbar__icon">🔍</span>
+            <span class="navbar__icon">🔔</span>
+            <div class="avatar">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Netflix-avatar.png" alt="Profile" />
+                <span>▾</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+        <div class="hero__bg"></div>
+        <img src="https://tse3.mm.bing.net/th/id/OIP.iCfB7084Mkn-HeiA8WCG2QHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Stranger Things" />
+        <div class="hero__content">
+            <div class="hero__badge">N SERIES</div>
+            <h1 class="hero__title">Stranger Things</h1>
+            <p class="hero__desc">When a young boy vanishes, a small town uncovers a mystery involving secret
+                experiments, terrifying supernatural forces, and one very strange little girl.</p>
+            <div class="hero__rating">
+                <span class="match">97% Match</span>
+                <span class="age-rating">TV-14</span>
+                <span class="seasons">4 Seasons</span>
+                <span class="hd">HD</span>
+            </div>
+            <div class="hero__actions">
+                <button class="btn btn--play">▶ Play</button>
+                <button class="btn btn--info">ℹ More Info</button>
+            </div>
+        </div>
+        <div class="hero__fade"></div>
+    </section>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main class="content">
+
+        <!-- Row 1: Trending Now -->
+        <section class="row">
+            <h2 class="row__title">Trending Now</h2>
+            <div class="row__slider">
+
+                <div class="card card--tall">
+                    <img src="https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg" alt="Oppenheimer" />
+                    <div class="card__overlay">
+                        <div class="card__title">Oppenheimer</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">98% Match</span> <span class="age-rating">R</span>
+                        </div>
+                        <div class="card__genres">Thriller • Drama • History</div>
+                    </div>
+                </div>
+
+                <div class="card card--tall">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.VyJp5u9CUgxUFXclOgY8XwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Barbie" />
+                    <div class="card__overlay">
+                        <div class="card__title">Barbie</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">94% Match</span> <span
+                                class="age-rating">PG-13</span></div>
+                        <div class="card__genres">Comedy • Fantasy • Adventure</div>
+                    </div>
+                </div>
+
+                <div class="card card--tall">
+                    <img src="https://tse1.mm.bing.net/th/id/OIP.18RQhv-6KIemBdPRfL59RAHaKj?rs=1&pid=ImgDetMain&o=7&rm=3" alt="John Wick 4" />
+                    <div class="card__overlay">
+                        <div class="card__title">John Wick: Chapter 4</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">96% Match</span> <span class="age-rating">R</span>
+                        </div>
+                        <div class="card__genres">Action • Thriller</div>
+                    </div>
+                </div>
+
+                <div class="card card--tall">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.jufrPpG1eU67x7q9ImdlEAHaKj?rs=1&pid=ImgDetMain&o=7&rm=3" alt="The Batman" />
+                    <div class="card__overlay">
+                        <div class="card__title">The Batman</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">91% Match</span> <span
+                                class="age-rating">PG-13</span></div>
+                        <div class="card__genres">Action • Crime • Drama</div>
+                    </div>
+                </div>
+
+                <div class="card card--tall">
+                    <img src="https://i5.walmartimages.com/seo/Guardians-of-the-Galaxy-Volume-3-DVD_f757264f-b35d-480d-9074-57ef16bb8e17.cb87e158b2d03cac70cd3676284e4b4a.jpeg" alt="Guardians Vol 3" />
+                    <div class="card__overlay">
+                        <div class="card__title">Guardians of the Galaxy Vol. 3</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">93% Match</span> <span
+                                class="age-rating">PG-13</span></div>
+                        <div class="card__genres">Action • Adventure • Sci-Fi</div>
+                    </div>
+                </div>
+
+                <div class="card card--tall">
+                    <img src="https://image.tmdb.org/t/p/w500/rktDFPbfHfUbArZ6OOOKsXcv0Bm.jpg" alt="The Flash" />
+                    <div class="card__overlay">
+                        <div class="card__title">The Flash</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">82% Match</span> <span
+                                class="age-rating">PG-13</span></div>
+                        <div class="card__genres">Action • Adventure • Fantasy</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Row 2: Netflix Originals -->
+        <section class="row">
+            <h2 class="row__title"><span class="netflix-logo-small">N</span> Netflix Originals</h2>
+            <div class="row__slider">
+
+                <div class="card card--portrait">
+                    <img src="https://image.tmdb.org/t/p/w500/49WJfeN0moxb9IPfGn8AIqMGskD.jpg" alt="Stranger Things" />
+                    <div class="card__overlay">
+                        <div class="card__title">Stranger Things</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">97% Match</span> <span
+                                class="age-rating">TV-14</span></div>
+                        <div class="card__genres">Sci-Fi • Horror • Drama</div>
+                    </div>
+                </div>
+
+                <div class="card card--portrait">
+                    <img src="https://posterspy.com/wp-content/uploads/2023/01/Wednesday-2.jpg" alt="Wednesday" />
+                    <div class="card__overlay">
+                        <div class="card__title">Wednesday</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">90% Match</span> <span
+                                class="age-rating">TV-14</span></div>
+                        <div class="card__genres">Comedy • Fantasy • Mystery</div>
+                    </div>
+                </div>
+
+                <div class="card card--portrait">
+                    <img src="https://people.com/thmb/ricUuXL3PiPzHUTqPO73ep_LnnU=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x0:751x2)/the-crown-102623-2-8f8c20770aa24fc7a4a9b1ad7531998b.jpg" alt="The Crown" />
+                    <div class="card__overlay">
+                        <div class="card__title">The Crown</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">89% Match</span> <span
+                                class="age-rating">TV-MA</span></div>
+                        <div class="card__genres">Drama • History • Biography</div>
+                    </div>
+                </div>
+
+                <div class="card card--portrait">
+                    <img src="https://image.tmdb.org/t/p/w500/reEMJA1uzscCbkpeRJeTT2bjqUp.jpg" alt="Money Heist" />
+                    <div class="card__overlay">
+                        <div class="card__title">Money Heist</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">95% Match</span> <span
+                                class="age-rating">TV-MA</span></div>
+                        <div class="card__genres">Crime • Drama • Thriller</div>
+                    </div>
+                </div>
+
+                <div class="card card--portrait">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMTg5NjY0NGEtMDFhOS00MzJiLTg1NWEtZDhhNWQ5MmE4ZWIxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Squid Game" />
+                    <div class="card__overlay">
+                        <div class="card__title">Squid Game</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">98% Match</span> <span
+                                class="age-rating">TV-MA</span></div>
+                        <div class="card__genres">Drama • Thriller • Mystery</div>
+                    </div>
+                </div>
+
+                <div class="card card--portrait">
+                    <img src="https://static1.colliderimages.com/wordpress/wp-content/uploads/2021/09/Ozark-Season-4-social.jpg" alt="Ozark" />
+                    <div class="card__overlay">
+                        <div class="card__title">Ozark</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">93% Match</span> <span
+                                class="age-rating">TV-MA</span></div>
+                        <div class="card__genres">Crime • Drama • Thriller</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Row 3: Top Picks -->
+        <section class="row">
+            <h2 class="row__title">Top Picks for You</h2>
+            <div class="row__slider">
+
+                <div class="card card--tall">
+                    <img src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg" alt="Interstellar" />
+                    <div class="card__overlay">
+                        <div class="card__title">Interstellar</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">99% Match</span> <span
+                                class="age-rating">PG-13</span></div>
+                        <div class="card__genres">Sci-Fi • Drama • Adventure</div>
+                    </div>
+                </div>
+
+                <div class="card card--tall">
+                    <img src="https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg" alt="The Dark Knight" />
+                    <div class="card__overlay">
+                        <div class="card__title">The Dark Knight</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">99% Match</span> <span
+                                class="age-rating">PG-13</span></div>
+                        <div class="card__genres">Action • Crime • Drama</div>
+                    </div>
+                </div>
+
+                <div class="card card--tall">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.jN2P8wsoWtf_AADLXQ6SNAHaLH?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Dune" />
+                    <div class="card__overlay">
+                        <div class="card__title">Dune: Part One</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">95% Match</span> <span
+                                class="age-rating">PG-13</span></div>
+                        <div class="card__genres">Sci-Fi • Adventure • Drama</div>
+                    </div>
+                </div>
+
+                <div class="card card--tall">
+                    <img src="https://image.tmdb.org/t/p/w500/t6HIqrRAclMCA60NsSmeqe9RmNV.jpg" alt="Avatar 2" />
+                    <div class="card__overlay">
+                        <div class="card__title">Avatar: The Way of Water</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">88% Match</span> <span
+                                class="age-rating">PG-13</span></div>
+                        <div class="card__genres">Sci-Fi • Adventure • Action</div>
+                    </div>
+                </div>
+
+                <div class="card card--tall">
+                    <img src="https://static1.srcdn.com/wordpress/wp-content/uploads/2024/02/top-gun-maveric-thumbnail.jpg" alt="Top Gun Maverick" />
+                    <div class="card__overlay">
+                        <div class="card__title">Top Gun: Maverick</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">97% Match</span> <span
+                                class="age-rating">PG-13</span></div>
+                        <div class="card__genres">Action • Drama</div>
+                    </div>
+                </div>
+
+                <div class="card card--tall">
+                    <img src="https://image.tmdb.org/t/p/w500/w3LxiVYdWWRvEVdn5RYq6jIqkb1.jpg"
+                        alt="Everything Everywhere" />
+                    <div class="card__overlay">
+                        <div class="card__title">Everything Everywhere All at Once</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">96% Match</span> <span class="age-rating">R</span>
+                        </div>
+                        <div class="card__genres">Sci-Fi • Action • Comedy</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Row 4: Continue Watching -->
+        <section class="row">
+            <h2 class="row__title">Continue Watching</h2>
+            <div class="row__slider">
+
+                <div class="card card--tall card--continue">
+                    <img src="https://wallpapers.com/images/hd/grunge-yellow-breaking-bad-poster-bkbu0hjpevu9ouog.jpg" alt="Breaking Bad" />
+                    <div class="progress-bar">
+                        <div class="progress-bar__fill" style="width:65%"></div>
+                    </div>
+                    <div class="card__overlay">
+                        <div class="card__title">Breaking Bad</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">100% Match</span> <span
+                                class="age-rating">TV-MA</span></div>
+                        <div class="card__genres">Crime • Drama • Thriller</div>
+                    </div>
+                </div>
+
+                <div class="card card--tall card--continue">
+                    <img src="https://image.tmdb.org/t/p/w500/suopoADq0k8YZr4dQXcU6pToj6s.jpg" alt="Game of Thrones" />
+                    <div class="progress-bar">
+                        <div class="progress-bar__fill" style="width:40%"></div>
+                    </div>
+                    <div class="card__overlay">
+                        <div class="card__title">Game of Thrones</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">97% Match</span> <span
+                                class="age-rating">TV-MA</span></div>
+                        <div class="card__genres">Fantasy • Drama • Adventure</div>
+                    </div>
+                </div>
+
+                <div class="card card--tall card--continue">
+                    <img src="https://images-na.ssl-images-amazon.com/images/S/pv-target-images/f7ffc4ffa21f3ae373bacf9502771bf724f2503b177e415d8aacc56d6ca05970._RI_TTW_.jpg" alt="Peaky Blinders" />
+                    <div class="progress-bar">
+                        <div class="progress-bar__fill" style="width:80%"></div>
+                    </div>
+                    <div class="card__overlay">
+                        <div class="card__title">Peaky Blinders</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">95% Match</span> <span
+                                class="age-rating">TV-MA</span></div>
+                        <div class="card__genres">Crime • Drama • History</div>
+                    </div>
+                </div>
+
+                <div class="card card--tall card--continue">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.e5Y0Wlys5I1V_Bd7fvYWHAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Better Call Saul" />
+                    <div class="progress-bar">
+                        <div class="progress-bar__fill" style="width:25%"></div>
+                    </div>
+                    <div class="card__overlay">
+                        <div class="card__title">Better Call Saul</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">99% Match</span> <span
+                                class="age-rating">TV-MA</span></div>
+                        <div class="card__genres">Crime • Drama • Thriller</div>
+                    </div>
+                </div>
+
+                <div class="card card--tall card--continue">
+                    <img src="https://image.tmdb.org/t/p/w500/uKvVjHNqB5VmOrdxqAt2F7J78ED.jpg" alt="The Last of Us" />
+                    <div class="progress-bar">
+                        <div class="progress-bar__fill" style="width:55%"></div>
+                    </div>
+                    <div class="card__overlay">
+                        <div class="card__title">The Last of Us</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">98% Match</span> <span
+                                class="age-rating">TV-MA</span></div>
+                        <div class="card__genres">Drama • Horror • Adventure</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Row 5: Action & Adventure -->
+        <section class="row">
+            <h2 class="row__title">Action &amp; Adventure</h2>
+            <div class="row__slider">
+
+                <div class="card card--tall">
+                    <img src="https://image.tmdb.org/t/p/w500/or06FN3Dka5tukK1e9sl16pB3iy.jpg" alt="Avengers Endgame" />
+                    <div class="card__overlay">
+                        <div class="card__title">Avengers: Endgame</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">96% Match</span> <span
+                                class="age-rating">PG-13</span></div>
+                        <div class="card__genres">Action • Adventure • Sci-Fi</div>
+                    </div>
+                </div>
+
+                <div class="card card--tall">
+                    <img src="https://static1.srcdn.com/wordpress/wp-content/uploads/2023/05/mission-impossible-poster.jpg"
+                        alt="Mission Impossible" />
+                    <div class="card__overlay">
+                        <div class="card__title">Mission: Impossible – Dead Reckoning</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">92% Match</span> <span
+                                class="age-rating">PG-13</span></div>
+                        <div class="card__genres">Action • Adventure • Thriller</div>
+                    </div>
+                </div>
+
+                <div class="card card--tall">
+                    <img src="https://image.tmdb.org/t/p/w500/4XM8DUTQb3lhLemJC51Jx4a2EuA.jpg" alt="Fast X" />
+                    <div class="card__overlay">
+                        <div class="card__title">Fast X</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">84% Match</span> <span
+                                class="age-rating">PG-13</span></div>
+                        <div class="card__genres">Action • Adventure • Crime</div>
+                    </div>
+                </div>
+
+                <div class="card card--tall">
+                    <img src="https://m.media-amazon.com/images/M/MV5BMTgxNzY2NjIxOV5BMl5BanBnXkFtZTcwNzU3ODMzMw@@._V1_.jpg" alt="Fight Club" />
+                    <div class="card__overlay">
+                        <div class="card__title">Fight Club</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">97% Match</span> <span class="age-rating">R</span>
+                        </div>
+                        <div class="card__genres">Drama • Thriller</div>
+                    </div>
+                </div>
+
+                <div class="card card--tall">
+                    <img src="https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg" alt="Inception" />
+                    <div class="card__overlay">
+                        <div class="card__title">Inception</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">99% Match</span> <span
+                                class="age-rating">PG-13</span></div>
+                        <div class="card__genres">Sci-Fi • Action • Thriller</div>
+                    </div>
+                </div>
+
+                <div class="card card--tall">
+                    <img src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg" alt="Spider-Man" />
+                    <div class="card__overlay">
+                        <div class="card__title">Spider-Man: No Way Home</div>
+                        <div class="card__actions">
+                            <button class="card__btn card__btn--play">▶</button>
+                            <button class="card__btn card__btn--add">+</button>
+                            <button class="card__btn card__btn--like">👍</button>
+                            <button class="card__btn card__btn--info">⌄</button>
+                        </div>
+                        <div class="card__meta"><span class="match">94% Match</span> <span
+                                class="age-rating">PG-13</span></div>
+                        <div class="card__genres">Action • Adventure • Sci-Fi</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer__inner">
+            <p class="footer__contact"><a href="#">Questions? Contact us.</a></p>
+            <div class="footer__links">
+                <a href="#">FAQ</a>
+                <a href="#">Help Centre</a>
+                <a href="#">Account</a>
+                <a href="#">Media Centre</a>
+                <a href="#">Investor Relations</a>
+                <a href="#">Jobs</a>
+                <a href="#">Ways to Watch</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Privacy</a>
+                <a href="#">Cookie Preferences</a>
+                <a href="#">Corporate Information</a>
+                <a href="#">Contact Us</a>
+                <a href="#">Speed Test</a>
+                <a href="#">Legal Notices</a>
+                <a href="#">Only on Netflix</a>
+            </div>
+            <div class="footer__lang">
+                <span>🌐</span>
+                <select>
+                    <option>English</option>
+                    <option>हिन्दी</option>
+                    <option>தமிழ்</option>
+                    <option>తెలుగు</option>
+                </select>
+            </div>
+            <p class="footer__copy">© 1997–2026 Netflix, Inc.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
